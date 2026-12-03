@@ -1,4 +1,7 @@
 # Malaysia Labour Market Analytics
+
+Data/PowerBI/Documentation/Screenshots/dashboard_overview.png
+
 An interactive Power BI dashboard analysing Malaysia's monthly labour market statistics using official data from the Department of Statistics Malaysia (DOSM).
 
 ## Project Overview
